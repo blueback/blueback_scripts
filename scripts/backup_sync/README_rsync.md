@@ -13,3 +13,13 @@ To exclude from a exclude list
 To exclude hidden files
 =======================
     rsync -avh --progress --exclude=".*" /mnt/external_drive ~/backup
+
+To keep trying rsync
+=======================
+create a script as follows:-
+
+    #!/usr/bin/bash
+    while ! rsync -avhP username@remote_host:/path/to/source/dir /path/to/dest/dir; do
+        echo "Transfer failed. Retrying in 1 seconds..."
+        sleep 1
+    done
