@@ -19,3 +19,19 @@ WSL mounting
 3. To unmount the disk on wsl
 
         wsl --unmount \\.\PHYSICALDRIVE1
+
+USBIPD mounting
+------------------------
+1. Install usbipd in windows powershell:-
+
+        winget install usbipd
+2. Find the device's busid:-
+
+        usbipd list
+3. Bind/attach the drive:-
+
+        usbipd bind --busid 2-4
+        usbipd attach --wsl --busid 2-4
+4. Detach the drive:-
+
+        usbipd detach --busid 2-4
