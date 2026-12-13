@@ -4,11 +4,13 @@ command to Create partition
 
         # for Ubuntu
         sudo apt update
+        sudo apt install --reinstall coreutils
         sudo apt install gdisk cryptsetup e2fsprogs f3
         sudo apt install usbutils
 
         # for Arch Linux:-
         sudo pacman -Syu
+        sudo pacman -S coreutils
         sudo pacman -S f3 e2fsprogs cryptsetup gptfdisk parted smartmontools
         sudo pacman -S usbutils
 2. Identify device:-
