@@ -27,7 +27,7 @@ command to Create partition
 3. Encrypt:-
 
         sudo cryptsetup luksFormat ~/vault.img
-4. Format filesystem:-
+4. Open encryption:-
 
         sudo cryptsetup open ~/vault.img my_vault
 5. Fill the unlocked mapper device with zero:-
@@ -46,10 +46,10 @@ command to Create partition
 
 7. Unmont:-
 
-        sudo umount /mnt/luks_virtual
-8. Encrypt:-
+        sudo umount /mnt/my_vault
+4. Close encryption:-
 
-        sudo cryptsetup close luks_virtual
+        sudo cryptsetup close my_vault
 
 
 
