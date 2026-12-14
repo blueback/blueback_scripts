@@ -7,12 +7,15 @@ command to Create partition
         sudo apt install --reinstall coreutils
         sudo apt install gdisk cryptsetup e2fsprogs f3
         sudo apt install usbutils
+        suto apt install smartmontools
 
         # for Arch Linux:-
         sudo pacman -Syu
         sudo pacman -S coreutils
         sudo pacman -S f3 e2fsprogs cryptsetup gptfdisk parted smartmontools
         sudo pacman -S usbutils
+        sudo systemctl enable --now smartd.service
+
 2. Identify device:-
 
         lsblk -o NAME,SIZE,TYPE,FSTYPE,MODEL,TRAN,MOUNTPOINTS
