@@ -1,6 +1,19 @@
 command to open drive readonly
 ===================================
 1. Disable automatic mounting from your desktop environment.
+
+        echo $XDG_CURRENT_DESKTOP
+        echo $DESKTOP_SESSION
+        # should print gnome or kde
+
+        # For gnome get the settings:-
+        gsettings get org.gnome.desktop.media-handling automount
+        gsettings get org.gnome.desktop.media-handling automount-open
+
+        # Then set the settings to false:-
+        gsettings set org.gnome.desktop.media-handling automount false
+        gsettings set org.gnome.desktop.media-handling automount-open false
+
 2. Make the entire USB device readonly:-
     1. identify the drive:-
     
